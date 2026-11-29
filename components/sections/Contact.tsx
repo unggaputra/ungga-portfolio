@@ -132,7 +132,7 @@ export default function Contact() {
     <>
       <section
         id="contact"
-        className="bg-[#101010] px-6 py-24 text-white md:py-32"
+        className="theme-section px-6 py-24 md:py-32"
       >
         <div className="mx-auto max-w-7xl">
 
@@ -148,12 +148,12 @@ export default function Contact() {
               Kontak & Koneksi
             </p>
 
-            <h2 className="text-4xl font-bold tracking-tight md:text-6xl">
+            <h2 className="text-4xl font-bold tracking-tight theme-text md:text-6xl">
               Hubungi Saya
               <span className="text-orange-500">.</span>
             </h2>
 
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-zinc-400">
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed theme-secondary">
               Saya terbuka untuk berbagai peluang, kolaborasi,
               dan diskusi menarik. Silakan hubungi saya melalui
               formulir atau informasi kontak yang tersedia.
@@ -177,79 +177,79 @@ export default function Contact() {
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-green-500/50 hover:shadow-[0_8px_25px_rgba(34,197,94,0.08)]"
+                className="group flex items-center gap-5 rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-green-500/50 hover:shadow-[0_8px_25px_rgba(34,197,94,0.08)]"
               >
                 <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-green-500/15 text-green-500 transition-colors group-hover:bg-green-500/25">
                   <FaWhatsapp size={27} />
                 </div>
 
                 <div className="min-w-0 flex-1">
-                  <p className="mb-1 text-xs font-semibold text-zinc-500">
+                  <p className="mb-1 text-xs font-semibold theme-muted">
                     WHATSAPP
                   </p>
 
-                  <p className="text-lg font-bold text-white">
+                  <p className="text-lg font-bold theme-text">
                     0822-2863-5167
                   </p>
                 </div>
 
                 <ArrowUpRight
                   size={20}
-                  className="shrink-0 text-zinc-500 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-green-500"
+                  className="shrink-0 theme-muted transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-green-500"
                 />
               </a>
 
               {/* Email */}
               <a
                 href="mailto:unggaputra@gmail.com"
-                className="group flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-[0_8px_25px_rgba(249,115,22,0.08)]"
+                className="group flex items-center gap-5 rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-[0_8px_25px_rgba(249,115,22,0.08)]"
               >
                 <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-orange-500/15 text-orange-500 transition-colors group-hover:bg-orange-500/25">
                   <Mail size={26} />
                 </div>
 
                 <div className="min-w-0 flex-1">
-                  <p className="mb-1 text-xs font-semibold text-zinc-500">
+                  <p className="mb-1 text-xs font-semibold theme-muted">
                     EMAIL RESMI
                   </p>
 
-                  <p className="break-all text-base font-bold text-white">
+                  <p className="break-all text-base font-bold theme-text">
                     unggaputra@gmail.com
                   </p>
                 </div>
 
                 <ArrowUpRight
                   size={20}
-                  className="shrink-0 text-zinc-500 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-orange-500"
+                  className="shrink-0 theme-muted transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-orange-500"
                 />
               </a>
 
               {/* Location */}
-              <div className="flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20">
+              <div className="flex items-center gap-5 rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20">
                 <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400">
                   <MapPin size={26} />
                 </div>
 
                 <div className="min-w-0">
-                  <p className="mb-1 text-xs font-semibold text-zinc-500">
+                  <p className="mb-1 text-xs font-semibold theme-muted">
                     DOMISILI / LOKASI
                   </p>
 
-                  <p className="text-base font-bold text-white">
+                  <p className="text-base font-bold theme-text">
                     Malang, Jawa Timur, Indonesia
                   </p>
                 </div>
               </div>
 
               {/* Social Media */}
-              <div className="rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20">
+              <div className="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20">
                 <div className="mb-5 flex items-center gap-3">
                   <MessageCircle
                     size={19}
                     className="text-orange-500"
                   />
 
-                  <h3 className="font-bold text-white">
+                  <h3 className="font-bold theme-text">
                     Koneksi Jaringan Sosial
                   </h3>
                 </div>
@@ -264,7 +264,7 @@ export default function Contact() {
                         href={social.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2.5 text-sm font-medium text-zinc-400 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:bg-orange-500/10 hover:text-orange-500"
+                        className="group inline-flex items-center gap-2 rounded-full border border-[var(--border-color)] px-4 py-2.5 text-sm font-medium theme-secondary transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:bg-orange-500/10 hover:text-orange-500"
                       >
                         <Icon size={16} />
                         {social.label}
@@ -286,7 +286,7 @@ export default function Contact() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="order-1 rounded-3xl border border-white/10 bg-[#171313] p-6 shadow-xl md:p-9 lg:order-2 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
+              className="order-1 rounded-3xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 shadow-xl md:p-9 lg:order-2 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
             >
               <div className="mb-8">
                 <div className="mb-4 flex items-center gap-3">
@@ -295,12 +295,12 @@ export default function Contact() {
                     className="text-orange-500"
                   />
 
-                  <h3 className="text-2xl font-bold">
+                  <h3 className="text-2xl font-bold theme-text">
                     Kirim Pesan
                   </h3>
                 </div>
 
-                <p className="text-sm leading-relaxed text-zinc-400">
+                <p className="text-sm leading-relaxed theme-secondary">
                   Isi formulir di bawah ini untuk mengirimkan
                   pesan secara langsung ke email saya.
                 </p>
@@ -316,7 +316,7 @@ export default function Contact() {
                   <div>
                     <label
                       htmlFor="contact-name"
-                      className="mb-2 block text-sm font-semibold text-zinc-300"
+                      className="mb-2 block text-sm font-semibold theme-secondary"
                     >
                       Nama Lengkap
                       <span className="text-orange-500"> *</span>
@@ -332,14 +332,14 @@ export default function Contact() {
                       value={form.name}
                       onChange={handleChange}
                       placeholder="Contoh: Budi Santoso"
-                      className="w-full rounded-xl border border-white/10 bg-[#100e0e] px-4 py-3 text-sm text-white outline-none transition-all placeholder:text-zinc-600 focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
+                      className="w-full rounded-xl border border-[var(--border-color)] bg-[var(--input-bg)] px-4 py-3 text-sm theme-text outline-none transition-all placeholder:text-[var(--text-muted)] focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="mb-2 block text-sm font-semibold text-zinc-300"
+                      className="mb-2 block text-sm font-semibold theme-secondary"
                     >
                       Alamat Email
                       <span className="text-orange-500"> *</span>
@@ -355,7 +355,7 @@ export default function Contact() {
                       value={form.email}
                       onChange={handleChange}
                       placeholder="nama@email.com"
-                      className="w-full rounded-xl border border-white/10 bg-[#100e0e] px-4 py-3 text-sm text-white outline-none transition-all placeholder:text-zinc-600 focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
+                      className="w-full rounded-xl border border-[var(--border-color)] bg-[var(--input-bg)] px-4 py-3 text-sm theme-text outline-none transition-all placeholder:text-[var(--text-muted)] focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
                     />
                   </div>
                 </div>
@@ -364,7 +364,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="contact-subject"
-                    className="mb-2 block text-sm font-semibold text-zinc-300"
+                    className="mb-2 block text-sm font-semibold theme-secondary"
                   >
                     Subjek / Topik
                     <span className="text-orange-500"> *</span>
@@ -379,7 +379,7 @@ export default function Contact() {
                     value={form.subject}
                     onChange={handleChange}
                     placeholder="Contoh: Diskusi Proyek Web Enterprise"
-                    className="w-full rounded-xl border border-white/10 bg-[#100e0e] px-4 py-3 text-sm text-white outline-none transition-all placeholder:text-zinc-600 focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
+                    className="w-full rounded-xl border border-[var(--border-color)] bg-[var(--input-bg)] px-4 py-3 text-sm theme-text outline-none transition-all placeholder:text-[var(--text-muted)] focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
                   />
                 </div>
 
@@ -387,7 +387,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="contact-message"
-                    className="mb-2 block text-sm font-semibold text-zinc-300"
+                    className="mb-2 block text-sm font-semibold theme-secondary"
                   >
                     Pesan Anda
                     <span className="text-orange-500"> *</span>
@@ -402,7 +402,7 @@ export default function Contact() {
                     value={form.message}
                     onChange={handleChange}
                     placeholder="Ceritakan gambaran kebutuhan sistem, pertanyaan, atau ide proyek Anda di sini..."
-                    className="w-full resize-y rounded-xl border border-white/10 bg-[#100e0e] px-4 py-3 text-sm text-white outline-none transition-all placeholder:text-zinc-600 focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
+                    className="w-full resize-y rounded-xl border border-[var(--border-color)] bg-[var(--input-bg)] px-4 py-3 text-sm theme-text outline-none transition-all placeholder:text-[var(--text-muted)] focus:border-orange-500 focus:ring-1 focus:ring-orange-500/30"
                   />
                 </div>
 

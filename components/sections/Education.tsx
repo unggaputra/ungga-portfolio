@@ -13,7 +13,7 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="bg-[#101010] px-6 py-24 md:py-32"
+      className="theme-section px-6 py-24 md:py-32"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section Heading */}
@@ -28,7 +28,7 @@ export default function Education() {
             Latar Belakang Akademis
           </p>
 
-          <h2 className="text-4xl font-bold tracking-tight text-white md:text-6xl">
+          <h2 className="text-4xl font-bold tracking-tight theme-text md:text-6xl">
             Pendidikan<span className="text-orange-500">.</span>
           </h2>
         </motion.div>
@@ -39,7 +39,7 @@ export default function Education() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="group mx-auto max-w-2xl rounded-2xl border border-white/10 bg-[#171313] p-6 shadow-lg md:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
+          className="group mx-auto max-w-2xl rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 shadow-lg md:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
         >
           {/* Logo and University Information */}
           <div className="flex items-start gap-4">
@@ -57,13 +57,13 @@ export default function Education() {
             {/* University Details */}
             <div className="min-w-0 flex-1">
               {/* Study Period */}
-              <div className="flex items-center gap-2 text-sm font-medium text-white">
+              <div className="flex items-center gap-2 text-sm font-medium theme-text">
                 <CalendarDays size={15} />
                 <span>2020 – 2026</span>
               </div>
 
               {/* University Name */}
-              <h3 className="mt-2 text-lg font-bold leading-snug text-white md:text-xl transition-colors group-hover:text-orange-500">
+              <h3 className="mt-2 text-lg font-bold leading-snug theme-text md:text-xl transition-colors group-hover:text-orange-500">
                 Universitas Muhammadiyah Malang
               </h3>
             </div>
@@ -71,7 +71,7 @@ export default function Education() {
 
           {/* Degree and GPA */}
           <div className="mt-4 flex flex-wrap items-center gap-3">
-            <div className="flex items-center gap-2 text-sm font-semibold text-white">
+            <div className="flex items-center gap-2 text-sm font-semibold theme-text">
               <Award size={17} />
               <span>S1 – Informatika (S.Kom)</span>
             </div>
@@ -82,7 +82,7 @@ export default function Education() {
           </div>
 
           {/* Education Description */}
-          <p className="mt-3 text-sm leading-6 text-zinc-500 md:text-base md:leading-7">
+          <p className="mt-3 text-sm leading-6 theme-muted md:text-base md:leading-7">
             Menempuh pendidikan Informatika dengan peminatan utama
              di Data Science dan machine learning, didukung kemampuan
              lintas bidang IT seperti pengembangan aplikasi dan web,
@@ -91,7 +91,7 @@ export default function Education() {
           </p>
 
           {/* Official Website */}
-          <div className="mt-6 border-t border-zinc-200 pt-3">
+          <div className="mt-6 border-t border-[var(--border-color)] pt-3">
             <a
               href="https://informatika.umm.ac.id/"
               target="_blank"

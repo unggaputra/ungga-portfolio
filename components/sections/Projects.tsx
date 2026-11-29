@@ -56,7 +56,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="bg-[#101010] px-6 py-24 text-white md:py-32"
+      className="theme-section px-6 py-24 md:py-32"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section Heading */}
@@ -71,12 +71,12 @@ export default function Projects() {
             Portofolio
           </p>
 
-          <h2 className="text-4xl font-bold tracking-tight md:text-6xl">
+          <h2 className="theme-text text-4xl font-bold tracking-tight md:text-6xl">
             Proyek Unggulan
             <span className="text-orange-500">.</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-zinc-400 md:text-base">
+          <p className="theme-secondary mx-auto mt-5 max-w-2xl text-sm leading-7 md:text-base">
             Kumpulan proyek pilihan yang menampilkan pengalaman saya di bidang
             data science, machine learning, dan pengembangan perangkat lunak.
           </p>
@@ -94,11 +94,10 @@ export default function Projects() {
                 duration: 0.5,
                 delay: (index % 3) * 0.1,
               }}
-              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#171313] transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/40 hover:shadow-xl hover:shadow-black/20"
+              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/40 hover:shadow-xl hover:shadow-black/20"
             >
-
               {/* Project Preview */}
-              <div className="group/preview relative h-48 overflow-hidden border-b border-white/10 bg-[#1A1A1A]">
+              <div className="group/preview relative h-48 overflow-hidden border-b border-[var(--border-color)] bg-[var(--input-bg)]">
                 {project.image ? (
                   <Image
                     src={project.image}
@@ -108,7 +107,7 @@ export default function Projects() {
                     className="object-cover transition-all duration-500 group-hover/preview:scale-105 group-hover/preview:blur-[2px]"
                   />
                 ) : (
-                  <div className="flex h-full items-center justify-center bg-gradient-to-br from-[#242424] via-[#171717] to-[#101010]">
+                  <div className="flex h-full items-center justify-center bg-gradient-to-br from-[var(--card-hover-bg)] via-[var(--card-bg)] to-[var(--page-bg)]">
                     <Code2
                       size={40}
                       className="text-orange-500"
@@ -144,11 +143,11 @@ export default function Projects() {
                   {project.category}
                 </p>
 
-                <h3 className="min-h-[2rem] text-base font-bold leading-snug text-white transition-colors duration-300 md:text-lg">
+                <h3 className="theme-text min-h-[2rem] text-base font-bold leading-snug transition-colors duration-300 md:text-lg">
                   {project.title}
                 </h3>
 
-                <p className="min-h-[6rem] text-sm leading-6 text-zinc-400">
+                <p className="theme-secondary min-h-[6rem] text-sm leading-6">
                   {project.description}
                 </p>
 
@@ -157,7 +156,7 @@ export default function Projects() {
                   {project.technologies.map((technology) => (
                     <span
                       key={technology}
-                      className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-zinc-400"
+                      className="theme-secondary rounded-full border border-[var(--border-color)] bg-[var(--input-bg)] px-3 py-1 text-xs font-medium"
                     >
                       {technology}
                     </span>
@@ -165,7 +164,7 @@ export default function Projects() {
                 </div>
 
                 {/* Detail Button & Source Link */}
-                <div className="mt-auto border-t border-white/10 pt-3">
+                <div className="mt-auto border-t border-[var(--border-color)] pt-3">
                   <div className="flex items-center justify-between">
                     <button
                       type="button"
@@ -181,7 +180,7 @@ export default function Projects() {
                         href={project.sourceUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-sm font-medium text-zinc-400 transition-colors hover:text-white"
+                        className="theme-secondary inline-flex items-center gap-2 text-sm font-medium transition-colors hover:text-orange-500"
                       >
                         {project.sourceLabel || "View Source"}
                         <ExternalLink size={15} />
@@ -215,7 +214,7 @@ export default function Projects() {
               exit={{ opacity: 0, y: 20, scale: 0.97 }}
               transition={{ duration: 0.25 }}
               onClick={(event) => event.stopPropagation()}
-              className="relative max-h-[85vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-white/10 bg-[#151515] shadow-2xl shadow-black/50"
+              className="relative max-h-[85vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] shadow-2xl shadow-black/50"
             >
               {/* Close Button */}
               <button
@@ -228,7 +227,7 @@ export default function Projects() {
               </button>
 
               {/* Main Project Image */}
-              <div className="relative h-56 overflow-hidden bg-[#1A1A1A] sm:h-72 md:h-96">
+              <div className="relative h-56 overflow-hidden bg-[var(--input-bg)] sm:h-72 md:h-96">
                 {selectedProject.image ? (
                   <Image
                     src={selectedProject.image}
@@ -243,7 +242,7 @@ export default function Projects() {
                   </div>
                 )}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#151515] via-transparent to-black/20" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--card-bg)] via-transparent to-black/20" />
               </div>
 
               {/* Modal Content */}
@@ -255,30 +254,28 @@ export default function Projects() {
                   </span>
 
                   {selectedProject.year && (
-                    <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-400">
+                    <span className="theme-secondary rounded-full border border-[var(--border-color)] bg-[var(--input-bg)] px-3 py-1 text-xs">
                       {selectedProject.year}
                     </span>
                   )}
                 </div>
 
                 {/* Project Title */}
-                <h2 className="text-2xl font-bold leading-tight text-white md:text-4xl">
+                <h2 className="theme-text text-2xl font-bold leading-tight md:text-4xl">
                   {selectedProject.title}
                 </h2>
 
                 {/* Project Description */}
-                <p className="mt-5 text-sm leading-7 text-zinc-400 md:text-base">
+                <p className="theme-secondary mt-5 text-sm leading-7 md:text-base">
                   {selectedProject.detailDescription ||
                     selectedProject.description}
                 </p>
-
-
 
                 {/* Documentation Gallery */}
                 {selectedProject.gallery &&
                   selectedProject.gallery.length > 0 && (
                     <div className="mt-10">
-                      <h3 className="mb-4 text-lg font-bold text-white">
+                      <h3 className="theme-text mb-4 text-lg font-bold">
                         Project Documentation
                       </h3>
 
@@ -286,7 +283,7 @@ export default function Projects() {
                         {selectedProject.gallery.map((image, imageIndex) => (
                           <div
                             key={`${image}-${imageIndex}`}
-                            className="mb-4 break-inside-avoid overflow-hidden rounded-xl border border-white/10 bg-[#1A1A1A]"
+                            className="mb-4 break-inside-avoid overflow-hidden rounded-xl border border-[var(--border-color)] bg-[var(--input-bg)]"
                           >
                             <Image
                               src={image}
@@ -302,21 +299,19 @@ export default function Projects() {
                     </div>
                   )}
 
-
                 {/* Project Features */}
                 {selectedProject.features &&
                   selectedProject.features.length > 0 && (
                     <div className="mt-10">
-                      <h3 className="mb-5 text-lg font-bold text-white">
-                        {selectedProject.featureTitle ||
-                          "Key Features"}
+                      <h3 className="theme-text mb-5 text-lg font-bold">
+                        {selectedProject.featureTitle || "Key Features"}
                       </h3>
 
                       <ul className="space-y-3">
                         {selectedProject.features.map((feature, featureIndex) => (
                           <li
                             key={`${feature}-${featureIndex}`}
-                            className="flex items-start gap-3 text-sm leading-6 text-zinc-400 md:text-base"
+                            className="theme-secondary flex items-start gap-3 text-sm leading-6 md:text-base"
                           >
                             <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-orange-500/10 text-orange-500">
                               <Check size={13} strokeWidth={3} />
@@ -345,8 +340,8 @@ export default function Projects() {
                 )}
 
                 {/* Technologies - Bottom Section */}
-                <div className="mt-10 border-t border-white/10 pt-6">
-                  <h3 className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-zinc-500">
+                <div className="mt-10 border-t border-[var(--border-color)] pt-6">
+                  <h3 className="theme-muted mb-4 text-sm font-semibold uppercase tracking-[0.2em]">
                     Technologies Used
                   </h3>
 

@@ -117,7 +117,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="bg-[#151515] px-6 py-28 md:py-36"
+      className="theme-section px-6 py-28 md:py-36"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section Heading */}
@@ -132,7 +132,7 @@ export default function About() {
             TENTANG SAYA
           </p>
 
-          <h2 className="text-4xl font-bold text-white md:text-6xl">
+          <h2 className="theme-text text-4xl font-bold md:text-6xl">
             Mengenal Lebih <span className="text-orange-500">Dekat.</span>
           </h2>
         </motion.div>
@@ -147,7 +147,7 @@ export default function About() {
             transition={{ duration: 0.7 }}
             className="space-y-7"
           >
-            <h3 className="text-2xl font-semibold leading-relaxed text-white md:text-3xl">
+            <h3 className="theme-text text-2xl font-semibold leading-relaxed md:text-3xl">
               Tertarik pada data,
               <span className="text-orange-500">
                 {" "}menyukai teknologi,
@@ -155,13 +155,13 @@ export default function About() {
               dan senang membangun solusi yang bermanfaat.
             </h3>
 
-            <p className="leading-8 text-zinc-400">
+            <p className="theme-secondary leading-8">
               Saya merupakan lulusan S1 Informatika dari
               Universitas Muhammadiyah Malang dengan IPK 3,83
               dan sertifikasi Data Scientist dari BNSP.
             </p>
 
-            <p className="leading-8 text-zinc-400">
+            <p className="theme-secondary leading-8">
               Saya mulai mengeksplorasi bidang pengolahan
               data sejak semester 5 melalui komunitas dan
               berbagai proyek. Sejak itu, saya mempelajari
@@ -170,7 +170,7 @@ export default function About() {
               NLP, web scraping, serta Business Intelligence.
             </p>
 
-            <p className="leading-8 text-zinc-400">
+            <p className="theme-secondary leading-8">
               Selain mengerjakan proyek teknis, saya juga
               memiliki pengalaman dalam komunikasi pelanggan,
               pengelolaan data administrasi, dan pelaporan
@@ -194,7 +194,7 @@ export default function About() {
               return (
                 <div
                   key={item.title}
-                  className="group rounded-2xl border border-white/10 bg-[#171313] p-7 transition duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
+                  className="group rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-7 transition duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
                 >
                   <div className="flex items-start gap-5">
                     <div className="rounded-xl bg-orange-500/10 p-4 text-orange-500 transition group-hover:bg-orange-500 group-hover:text-black">
@@ -202,11 +202,11 @@ export default function About() {
                     </div>
 
                     <div>
-                      <p className="mb-2 text-sm text-zinc-500">
+                      <p className="theme-muted mb-2 text-sm">
                         0{index + 1} / {item.title}
                       </p>
 
-                      <h4 className="text-lg font-semibold text-white">
+                      <h4 className="theme-text text-lg font-semibold">
                         {item.description}
                       </h4>
                     </div>
@@ -230,14 +230,14 @@ export default function About() {
               KEMAMPUAN PROFESIONAL
             </p>
 
-            <h3 className="text-3xl font-bold text-white md:text-4xl">
+            <h3 className="theme-text text-3xl font-bold md:text-4xl">
               Keahlian &{" "}
               <span className="text-orange-500">
                 Pengalaman.
               </span>
             </h3>
 
-            <p className="mt-5 max-w-2xl leading-8 text-zinc-400">
+            <p className="theme-secondary mt-5 max-w-2xl leading-8">
               Berbagai teknologi, perangkat, dan kemampuan
               teknis yang telah saya pelajari serta terapkan
               melalui proyek akademik, mandiri, dan pengalaman
@@ -252,12 +252,12 @@ export default function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
-              className="rounded-2xl border border-white/10 bg-[#1C1515] p-6 md:p-9 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
+              className="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20 md:p-9"
             >
               <div className="mb-8 flex items-center gap-3">
                 <span className="h-6 w-2 rounded-full bg-orange-500" />
 
-                <h3 className="text-xl font-bold text-white">
+                <h3 className="theme-text text-xl font-bold">
                   Keahlian & Teknologi
                 </h3>
               </div>
@@ -271,7 +271,7 @@ export default function About() {
                       key={category.title}
                       className={
                         index !== skillCategories.length - 1
-                          ? "border-b border-white/10 pb-6"
+                          ? "border-b border-[var(--border-color)] pb-6"
                           : ""
                       }
                     >
@@ -281,7 +281,7 @@ export default function About() {
                           className="text-orange-500"
                         />
 
-                        <h4 className="font-semibold text-white">
+                        <h4 className="theme-text font-semibold">
                           {category.title}
                         </h4>
                       </div>
@@ -290,7 +290,7 @@ export default function About() {
                         {category.skills.map((skill) => (
                           <span
                             key={skill}
-                            className="rounded-full border border-white/10 bg-[#151515] px-3 py-1.5 text-xs font-medium text-zinc-400 transition duration-300 hover:border-orange-500/50 hover:text-orange-400"
+                            className="theme-secondary rounded-full border border-[var(--border-color)] bg-[var(--input-bg)] px-3 py-1.5 text-xs font-medium transition duration-300 hover:border-orange-500/50 hover:text-orange-400"
                           >
                             {skill}
                           </span>
@@ -308,12 +308,12 @@ export default function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
-              className="rounded-2xl border border-white/10 bg-[#1C1515] p-6 md:p-9 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
+              className="rounded-2xl border border-[var(--border-color)] bg-[var(--card-bg)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20 md:p-9"
             >
               <div className="mb-8 flex items-center gap-3">
                 <span className="h-6 w-2 rounded-full bg-emerald-400" />
 
-                <h3 className="text-xl font-bold text-white">
+                <h3 className="theme-text text-xl font-bold">
                   Pengalaman Proyek
                 </h3>
               </div>
@@ -322,7 +322,7 @@ export default function About() {
                 {projectExperiences.map((project) => (
                   <div
                     key={project.title}
-                    className="rounded-xl border border-white/10 bg-[#151313] p-4 transition duration-300 hover:border-emerald-400/40"
+                    className="theme-card rounded-xl border border-[var(--border-color)] p-4 transition duration-300 hover:border-emerald-400/40"
                   >
                     <div className="flex items-start gap-3">
                       <CheckCircle2
@@ -331,11 +331,11 @@ export default function About() {
                       />
 
                       <div>
-                        <h4 className="text-sm font-semibold leading-6 text-white">
+                        <h4 className="theme-text text-sm font-semibold leading-6">
                           {project.title}
                         </h4>
 
-                        <p className="mt-2 text-sm leading-6 text-zinc-400">
+                        <p className="theme-secondary mt-2 text-sm leading-6">
                           {project.description}
                         </p>
                       </div>
