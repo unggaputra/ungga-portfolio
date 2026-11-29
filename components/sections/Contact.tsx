@@ -177,7 +177,7 @@ export default function Contact() {
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-green-500/40 hover:shadow-[0_8px_25px_rgba(34,197,94,0.08)]"
+                className="group flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-green-500/50 hover:shadow-[0_8px_25px_rgba(34,197,94,0.08)]"
               >
                 <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-green-500/15 text-green-500 transition-colors group-hover:bg-green-500/25">
                   <FaWhatsapp size={27} />
@@ -202,7 +202,7 @@ export default function Contact() {
               {/* Email */}
               <a
                 href="mailto:unggaputra@gmail.com"
-                className="group flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/40 hover:shadow-[0_8px_25px_rgba(249,115,22,0.08)]"
+                className="group flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-[0_8px_25px_rgba(249,115,22,0.08)]"
               >
                 <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-orange-500/15 text-orange-500 transition-colors group-hover:bg-orange-500/25">
                   <Mail size={26} />
@@ -225,7 +225,7 @@ export default function Contact() {
               </a>
 
               {/* Location */}
-              <div className="flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6">
+              <div className="flex items-center gap-5 rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20">
                 <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400">
                   <MapPin size={26} />
                 </div>
@@ -242,7 +242,7 @@ export default function Contact() {
               </div>
 
               {/* Social Media */}
-              <div className="rounded-2xl border border-white/10 bg-[#171313] p-6">
+              <div className="rounded-2xl border border-white/10 bg-[#171313] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20">
                 <div className="mb-5 flex items-center gap-3">
                   <MessageCircle
                     size={19}
@@ -286,7 +286,7 @@ export default function Contact() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="order-1 rounded-3xl border border-white/10 bg-[#171313] p-6 shadow-xl md:p-9 lg:order-2"
+              className="order-1 rounded-3xl border border-white/10 bg-[#171313] p-6 shadow-xl md:p-9 lg:order-2 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
             >
               <div className="mb-8">
                 <div className="mb-4 flex items-center gap-3">

@@ -27,7 +27,7 @@ const highlights = [
   {
     icon: BriefcaseBusiness,
     title: "Pengalaman",
-    description: "Data Science & Dukungan Bisnis",
+    description: "Data Science & Pengembangan Website",
   },
 ];
 
@@ -100,11 +100,6 @@ const projectExperiences = [
     title: "Asisten AI untuk Dokumen Putusan Mahkamah Agung",
     description:
       "Membangun sistem Retrieval-Augmented Generation (RAG) menggunakan LangChain, ChromaDB, dan Gemini API untuk menjawab pertanyaan berdasarkan dokumen putusan Mahkamah Agung, dilengkapi antarmuka percakapan menggunakan Streamlit.",
-  },
-  {
-    title: "Dashboard Business Intelligence",
-    description:
-      "Mengintegrasikan dataset klien, proyek, dan tim menggunakan metode data blending di Looker Studio. Mengembangkan dashboard interaktif untuk memantau beban kerja tim, tren pendapatan klien, dan penyelesaian proyek.",
   },
   {
     title: "Pengenalan Bahasa Isyarat SIBI",
@@ -199,7 +194,7 @@ export default function About() {
               return (
                 <div
                   key={item.title}
-                  className="group rounded-2xl border border-white/10 bg-[#1C1C1C] p-7 transition duration-300 hover:border-orange-500/50"
+                  className="group rounded-2xl border border-white/10 bg-[#171313] p-7 transition duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
                 >
                   <div className="flex items-start gap-5">
                     <div className="rounded-xl bg-orange-500/10 p-4 text-orange-500 transition group-hover:bg-orange-500 group-hover:text-black">
@@ -257,7 +252,7 @@ export default function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
-              className="rounded-2xl border border-white/10 bg-[#1C1515] p-6 md:p-9"
+              className="rounded-2xl border border-white/10 bg-[#1C1515] p-6 md:p-9 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
             >
               <div className="mb-8 flex items-center gap-3">
                 <span className="h-6 w-2 rounded-full bg-orange-500" />
@@ -313,7 +308,7 @@ export default function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.7 }}
-              className="rounded-2xl border border-white/10 bg-[#1C1515] p-6 md:p-9"
+              className="rounded-2xl border border-white/10 bg-[#1C1515] p-6 md:p-9 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
             >
               <div className="mb-8 flex items-center gap-3">
                 <span className="h-6 w-2 rounded-full bg-emerald-400" />

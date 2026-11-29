@@ -80,7 +80,7 @@ export default function Certifications() {
                   duration: 0.5,
                   delay: index * 0.1,
                 }}
-                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#101010] transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/40 hover:shadow-xl hover:shadow-black/20"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#171313] transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
               >
                 {/* Certificate Image */}
                 <div className="relative h-48 overflow-hidden border-b border-white/10 bg-[#1A1A1A]">

@@ -39,7 +39,7 @@ export default function Education() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="group mx-auto max-w-2xl rounded-2xl border border-white/10 bg-[#151515] p-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 md:p-7"
+          className="group mx-auto max-w-2xl rounded-2xl border border-white/10 bg-[#171313] p-6 shadow-lg md:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/50 hover:shadow-xl hover:shadow-black/20"
         >
           {/* Logo and University Information */}
           <div className="flex items-start gap-4">
