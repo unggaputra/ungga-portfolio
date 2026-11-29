@@ -132,8 +132,8 @@ export default function Contact() {
     <>
       <section
         id="contact"
-        className="theme-section px-6 py-24 md:py-32"
-      >
+          className="bg-[var(--section-contact)] px-6 py-24 md:py-32"
+        >
         <div className="mx-auto max-w-7xl">
 
           {/* Section Heading */}

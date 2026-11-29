@@ -13,7 +13,7 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="theme-section px-6 py-24 md:py-32"
+      className="bg-[var(--section-education)] px-6 py-24 md:py-32"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section Heading */}

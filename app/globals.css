@@ -1,4 +1,3 @@
-
 @import "tailwindcss";
 
 /* ============================= */
@@ -12,7 +11,14 @@
   --foreground: #ffffff;
 
   --page-bg: #151515;
-  --section-bg: #151515;
+
+  --section-home: #151515;
+  --section-about: #1b1b1b;
+  --section-portfolio: #222222;
+  --section-education: #1b1b1b;
+  --section-certification: #151515;
+  --section-contact: #222222;
+  --section-footer: #151515;
   --card-bg: #1c1c1c;
   --card-hover-bg: #222222;
 
@@ -24,7 +30,7 @@
   --border-hover: rgba(255, 255, 255, 0.2);
 
   --input-bg: #202020;
-  
+
   --grid-color: rgba(255, 255, 255, 0.5);
 }
 
@@ -39,7 +45,14 @@
   --foreground: #18181b;
 
   --page-bg: #f8fafc;
-  --section-bg: #f8fafc;
+
+  --section-home: #ffffff;
+  --section-about: #f1f5f9;
+  --section-portfolio: #eaf0f6;
+  --section-education: #f1f5f9;
+  --section-certification: #ffffff;
+  --section-contact: #eaf0f6;
+  --section-footer: #ffffff;
   --card-bg: #ffffff;
   --card-hover-bg: #f1f5f9;
 

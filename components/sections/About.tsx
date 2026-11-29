@@ -117,7 +117,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="theme-section px-6 py-28 md:py-36"
+      className="bg-[var(--section-about)] px-6 py-28 md:py-36"
     >
       <div className="mx-auto max-w-7xl">
         {/* Section Heading */}
