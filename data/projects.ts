@@ -4,9 +4,10 @@ const projects = [
     title: "Sentiment Analysis using IndoBERTweet",
     category: "Data Science / NLP",
     description:
-      "Sentiment classification of public opinions about Generative AI in education using IndoBERTweet.",
+      "Analisis sentimen masyarakat terhadap penggunaan ChatGPT dalam pendidikan menggunakan IndoBERTweet dan perbandingan empat teknik augmentasi data.",
     detailDescription:
-      "Generative Artificial Intelligence is an artificial intelligence system capable of generating text, images, or other media based on user-provided prompts. This technology has the potential to be applied in various sectors, including education. This study aims to explore public sentiment toward the use of ChatGPT in education. The data were collected, processed, and classified into three class labels to form a dataset ready for the classification process. This study employs the IndoBERTweet model to perform text classification by applying four different data augmentation techniques. The performance of each augmentation technique was then evaluated and compared to identify the most optimal technique for the dataset and research context used in this study. The experimental results show that the back-translation augmentation technique achieved the best performance compared to the other three scenarios, with an accuracy of 86%. On macro average, the model obtained an F1-score of 83%. The model demonstrated the best performance in predicting the netral label with an F1-score of 88%, but still faced limitations in identifying the positive label with an F1-score of 73%, which was influenced by the limited amount of data in the positive category.",
+      "Penelitian ini mengeksplorasi sentimen masyarakat terhadap penggunaan ChatGPT dalam pendidikan. Data dikumpulkan, diproses, dan diklasifikasikan ke dalam tiga label kelas, kemudian diklasifikasikan menggunakan model IndoBERTweet dengan empat teknik augmentasi data yang dibandingkan kinerjanya. Augmentasi backtranslation memberikan hasil terbaik dengan akurasi 86% dan macro average F1-Score 83%. Model paling baik memprediksi label netral (F1-Score 88%), namun masih terbatas pada label positif (F1-Score 73%) akibat jumlah data yang lebih sedikit pada kategori tersebut.",
+
     technologies: ["Python", "IndoBERTweet", "PyTorch", "NLP"],
     year: "2026",
     image: "/images/projects/tugas-akhir-0.png",
@@ -16,9 +17,9 @@ const projects = [
     ],
     featureTitle: "Project Features",
     features: [
-      " Mengevaluasi persepsi dan potensi pemanfaatan generative AI dalam kegiatan pembelajaran berdasarkan analisis sentimen teks",
-      "Mengidentifikasi faktor apa saja yang memengaruhi serta dampak penerapan generative AI dalam konteks pembelajaran berdasarkan opini masyarakat pada platform X",
-      "Mengidentifikasi potensi risiko, isu etika, serta alternatif solusi guna mendorong pemanfaatan generative AI yang bertanggung jawab dalam pendidikan",
+      "Klasifikasi sentimen tiga kelas menggunakan IndoBERTweet",
+      "Perbandingan empat teknik augmentasi data",
+      "Akurasi 86% dengan augmentasi backtranslation",
     ],
     sourceUrl: "https://eprints.umm.ac.id/id/eprint/34673/",
     sourceLabel: "Lihat Hasil Penelitian",
@@ -88,9 +89,9 @@ const projects = [
     title: "SIBI Sign Language Recognition",
     category: "Computer Vision",
     description:
-      "A computer vision project for recognizing Indonesian Sign Language.",
+      "Proyek computer vision untuk mengenali Bahasa Isyarat Indonesia.",
     detailDescription:
-      "This project explores Indonesian Sign Language recognition using computer vision techniques. It uses OpenCV and MediaPipe as part of the image processing and recognition workflow.",
+      "Proyek ini mengeksplorasi pengenalan Bahasa Isyarat Indonesia menggunakan teknik computer vision. OpenCV dan MediaPipe digunakan sebagai bagian dari alur pengolahan citra dan pengenalan gestur.",
     technologies: [
       "Python",
       "OpenCV",
@@ -105,17 +106,42 @@ const projects = [
     ],
     featureTitle: "Project Features",
     features: [
-      "Image processing using OpenCV",
-      "Hand landmark detection using MediaPipe",
-      "Sign language dataset from Roboflow",
+      "Pengolahan citra menggunakan OpenCV",
+      "Deteksi landmark tangan menggunakan MediaPipe",
+      "Dataset bahasa isyarat dari Roboflow",
     ],
     github:
-      "https://github.com/ungghaputra/sibi-sign-language-recognition",
-    sourceUrl: "https://alamat-sumber-asli.com",
-    sourceLabel: "View Original Source",
+      "https://github.com/unggaputra/sibi-sign-language-recognition",
+    sourceUrl: "https://github.com/unggaputra/sibi-sign-language-recognition",
+    sourceLabel: "Lihat Sumber",
   },
   {
     number: "05",
+    title: "Project Management Dashboard",
+    category: "Data Visualization, Business Intelligence",
+    description:
+      "Dashboard interaktif di Looker Studio untuk memantau dan menganalisis progres proyek, mencakup status pekerjaan, kemajuan, dan ringkasan kinerja dalam satu tampilan.",
+    detailDescription:
+      "Proyek ini merupakan dashboard manajemen proyek yang dibangun menggunakan Looker Studio untuk membantu pemantauan proyek secara terpusat. Data proyek divisualisasikan dalam bentuk ringkasan metrik dan grafik interaktif sehingga progres, status, dan kinerja pekerjaan dapat dipahami dengan cepat. Dashboard dapat diakses secara online dan dibagikan kepada pemangku kepentingan tanpa perlu menginstal aplikasi tambahan.",
+    technologies: ["Looker Studio", "Google Sheets"],
+    year: "2024",
+    image: "/images/projects/project-management-dashboard.png",
+    gallery: [
+      "/images/projects/project-management-dashboard-1.png",
+    ],
+    featureTitle: "Project Features",
+    features: [
+      "Ringkasan progres proyek secara interaktif",
+      "Pelacakan tugas dan status pekerjaan",
+      "Visualisasi data dengan grafik dan scorecard",
+      "Dashboard online yang mudah dibagikan",
+    ],
+    sourceUrl:
+      "https://datastudio.google.com/reporting/774b0d75-a19b-47ff-ab3c-f6ff92aaa878",
+    sourceLabel: "Lihat Dashboard",
+  },
+  {
+    number: "06",
     title: "Smart IoT-Temperature-Monitoring",
     category: "Internet of Things",
     description:
@@ -133,14 +159,15 @@ const projects = [
     ],
     featureTitle: "Project Features",
     features: [
-      "Real-time temperature monitoring",
-      "Automated temperature control",
-      "Remote access via Blynk application",
-      "Data storage in InfluxDB Cloud"
+      "Pemantauan suhu secara real-time",
+      "Pengendalian suhu otomatis",
+      "Akses jarak jauh melalui aplikasi Blynk",
+      "Penyimpanan data di InfluxDB Cloud",
     ],
-    github: "https://github.com/unggaputra/ESP32-IoT-Temperature-Monitoring",
+    github:
+      "https://github.com/unggaputra/ESP32-IoT-Temperature-Monitoring",
     sourceUrl: "https://github.com/unggaputra/ESP32-IoT-Temperature-Monitoring",
-    sourcelabel: "View Original Source",
+    sourceLabel: "Lihat Sumber",
   },
 ];
 

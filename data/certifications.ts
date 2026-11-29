@@ -27,7 +27,7 @@ export const certifications: Certification[] = [
     category: "Pelatihan",
     year: "2026",
     image: "/images/certificates/GSWD.png",
-    credentialUrl: "https://www.credly.com/earner/earned/badge/b0496fc0-a88f-452a-a2b8-4fff97a7dc9a",
+    credentialUrl: "https://www.credly.com/badges/b0496fc0-a88f-452a-a2b8-4fff97a7dc9a/public_url",
   },
   {
     title: "CCNA: Switching, Routing, and Wireless Essentials",

@@ -180,9 +180,9 @@ export default function Projects() {
                         href={project.sourceUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="theme-secondary inline-flex items-center gap-2 text-sm font-medium transition-colors hover:text-orange-500"
+                        className="theme-secondary inline-flex items-center gap-2 text-sm font-medium transition-colors hover:!text-orange-500 hover:underline"
                       >
-                        {project.sourceLabel || "View Source"}
+                        {project.sourceLabel}
                         <ExternalLink size={15} />
                       </a>
                     )}

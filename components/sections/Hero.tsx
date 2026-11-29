@@ -14,7 +14,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="theme-section relative isolate flex min-h-screen items-center overflow-hidden px-6 pb-20 pt-32 md:pt-28"
+      className="relative isolate flex min-h-screen items-center overflow-hidden bg-[var(--section-home)] px-6 pb-20 pt-32 transition-colors duration-200 md:pt-28"
     >
       {/* Background Decoration */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
@@ -101,15 +101,20 @@ export default function Hero() {
 
             <a
               href="#projects"
-              className="theme-secondary group inline-flex items-center gap-3 rounded-full border border-[var(--border-color)] px-6 py-3.5 font-semibold transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/60 hover:text-orange-400 active:scale-[0.97]"
+              className="group inline-flex items-center gap-3 rounded-full border border-[var(--border-color)] px-6 py-3.5 font-semibold transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/60 hover:text-orange-500 active:scale-[0.97]"
             >
-              <FolderKanban size={17} />
+              <FolderKanban
+                size={17}
+                className="transition-colors duration-300 group-hover:text-orange-500"
+              />
 
-              Lihat Portofolio
+              <span className="transition-colors duration-300 group-hover:text-orange-500">
+                Lihat Portofolio
+              </span>
 
               <ArrowRight
                 size={16}
-                className="transition-transform duration-300 group-hover:translate-x-1"
+                className="transition-all duration-300 group-hover:translate-x-1 group-hover:text-orange-500"
               />
             </a>
           </div>

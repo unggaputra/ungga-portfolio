@@ -208,10 +208,10 @@ export default function Navbar() {
                 onClick={(event) =>
                   handleNavClick(event, item.href)
                 }
-                className={`relative rounded-full px-4 py-2.5 text-sm font-medium transition-colors duration-300 ${isActive
+                className={`relative rounded-full px-4 py-2.5 text-sm font-semibold transition-colors duration-300 ${isActive
                   ? "text-orange-500"
                   : isLight
-                    ? "text-zinc-600 hover:text-orange-500"
+                    ? "text-zinc-400 hover:text-orange-500"
                     : "text-zinc-400 hover:text-orange-500"
                   }`}
               >
@@ -220,7 +220,7 @@ export default function Navbar() {
                 {isActive && (
                   <motion.span
                     layoutId="navbar-active-indicator"
-                    className="absolute inset-0 -z-10 rounded-full border border-orange-500/50"
+                    className="absolute inset-0 -z-10 rounded-full bg-orange-500/20"
                     transition={{
                       type: "spring",
                       stiffness: 350,
@@ -235,8 +235,8 @@ export default function Navbar() {
 
         {/* Desktop Actions */}
         <div className="hidden items-center gap-3 md:flex">
-          <ThemeButton />
           <DownloadCV />
+          <ThemeButton />
         </div>
 
         {/* Mobile Actions */}
