@@ -67,6 +67,7 @@
   --font-mono: var(--font-geist-mono);
 }
 
+
 /* ============================= */
 /* GLOBAL STYLING */
 /* ============================= */
@@ -84,8 +85,8 @@ body {
   overflow-x: hidden;
 
   transition:
-    background-color 0.3s ease,
-    color 0.3s ease;
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 /* ============================= */
@@ -95,19 +96,13 @@ body {
 .theme-page {
   background-color: var(--page-bg);
   color: var(--text-primary);
-
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease;
+  transition: background-color 0.2s ease;
 }
 
 .theme-section {
   background-color: var(--section-bg);
   color: var(--text-primary);
-
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease;
+  transition: background-color 0.2s ease;
 }
 
 .theme-card {
@@ -116,9 +111,8 @@ body {
   border-color: var(--border-color);
 
   transition:
-    background-color 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease;
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .theme-card:hover {
@@ -127,22 +121,22 @@ body {
 
 .theme-text {
   color: var(--text-primary);
-  transition: color 0.3s ease;
+  transition: color 0.2s ease;
 }
 
 .theme-secondary {
   color: var(--text-secondary);
-  transition: color 0.3s ease;
+  transition: color 0.2s ease;
 }
 
 .theme-muted {
   color: var(--text-muted);
-  transition: color 0.3s ease;
+  transition: color 0.2s ease;
 }
 
 .theme-border {
   border-color: var(--border-color);
-  transition: border-color 0.3s ease;
+  transition: border-color 0.2s ease;
 }
 
 .theme-input {
@@ -151,14 +145,15 @@ body {
   border-color: var(--border-color);
 
   transition:
-    background-color 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease;
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .theme-input::placeholder {
   color: var(--text-muted);
 }
+
 
 /* ============================= */
 /* PORTFOLIO GLOBAL STYLING */
