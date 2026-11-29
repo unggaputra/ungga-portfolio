@@ -104,15 +104,20 @@ export default function Navbar() {
       return;
     }
 
-    // Tutup menu mobile
     setMenuOpen(false);
 
-    // Tunggu animasi dropdown selesai sebelum scroll
     window.setTimeout(
       () => {
-        target.scrollIntoView({
+        const navbarHeight = 80;
+
+        const targetPosition =
+          target.getBoundingClientRect().top +
+          window.scrollY -
+          navbarHeight;
+
+        window.scrollTo({
+          top: targetPosition,
           behavior: "smooth",
-          block: "start",
         });
 
         window.history.replaceState(null, "", href);

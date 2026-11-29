@@ -88,7 +88,7 @@
 html {
   background-color: var(--page-bg);
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 0;
 }
 
 body {
@@ -180,7 +180,7 @@ body {
 
 /* Anchor Offset */
 section[id] {
-  scroll-margin-top: 80px;
+  scroll-margin-top: 0;
 }
 
 /* Image Rendering */
