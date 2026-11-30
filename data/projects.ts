@@ -57,7 +57,7 @@ const projects = [
   },
   {
     number: "03",
-    title: "Tanya Jawab Putusan Mahkamah Agung (RAG)",
+    title: "Tanya Jawab Putusan MA (RAG)",
     category: "Generative AI",
     description:
       "Sistem tanya jawab berbasis RAG yang menjawab pertanyaan dari dokumen putusan Mahkamah Agung.",
@@ -117,6 +117,41 @@ const projects = [
   },
   {
     number: "05",
+    title: "News Summarizer (Web Scraping + NLP)",
+    category: "Natural Language Processing",
+    description:
+      "Aplikasi web yang mengambil artikel dari CNN Indonesia lewat URL dan meringkasnya otomatis menggunakan model T5 berbahasa Indonesia.",
+    detailDescription:
+      "Project ini adalah aplikasi peringkas berita berbasis Streamlit. Pengguna cukup menempelkan URL artikel CNN Indonesia, lalu sistem mengambil halaman dengan Requests, mengekstrak judul dan isi berita menggunakan BeautifulSoup, dan membersihkan teks dari elemen pengganggu seperti iklan, daftar isi, dan tautan 'Lihat Juga' dengan regex. Teks yang sudah bersih kemudian diringkas oleh model T5 berbahasa Indonesia (cahya/t5-base-indonesian-summarization-cased) dari Hugging Face dengan beam search untuk menghasilkan ringkasan yang ringkas dan tidak repetitif. Model di-cache agar hanya dimuat sekali per sesi server. Project ini dibuat untuk pembelajaran dan tidak berafiliasi dengan CNN Indonesia; ringkasan dihasilkan oleh model AI sehingga dapat mengandung ketidakakuratan dan perlu dibandingkan dengan artikel aslinya.",
+    technologies: [
+      "Python",
+      "Streamlit",
+      "Hugging Face Transformers",
+      "PyTorch",
+      "BeautifulSoup",
+      "Requests",
+    ],
+    year: "2024",
+    image: "/images/projects/cnn-news-summarizer.png",
+    gallery: [
+      "/images/projects/cnn-news-summarizer-1.png",
+      "/images/projects/cnn-news-summarizer-2.png",
+    ],
+    featureTitle: "Fitur Project",
+    features: [
+      "Web scraping otomatis untuk mengambil judul dan isi artikel CNN Indonesia dari URL yang dimasukkan pengguna",
+      "Pembersihan teks berbasis regex untuk membuang iklan, daftar isi, dan tautan 'Lihat Juga'",
+      "Peringkasan abstraktif dengan model T5 berbahasa Indonesia, memakai beam search dan pencegahan pengulangan n-gram",
+      "Penanganan error yang jelas untuk URL tidak valid, halaman tanpa isi berita, dan artikel yang terlalu pendek",
+      "Caching model dengan st.cache_resource agar pemrosesan berikutnya lebih cepat",
+    ],
+    github:
+      "https://github.com/unggaputra/cnn-news-summarizer",
+    sourceUrl: "https://unggaputra-cnn-news-summarizer.streamlit.app/",
+    sourceLabel: "Lihat Demo Aplikasi",
+  },
+  {
+    number: "06",
     title: "Project Management Dashboard",
     category: "Data Visualization, Business Intelligence",
     description:
@@ -141,7 +176,7 @@ const projects = [
     sourceLabel: "Lihat Dashboard",
   },
   {
-    number: "06",
+    number: "07",
     title: "Smart IoT-Temperature-Monitoring",
     category: "Internet of Things",
     description:
