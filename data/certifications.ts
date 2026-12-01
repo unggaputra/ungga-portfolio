@@ -17,7 +17,7 @@ export const certifications: Certification[] = [
     category: "Sertifikasi Kompetensi",
     year: "2026",
     image: "/images/certificates/sertifikasi-data-scientist.png",
-    certificateNumber: "04.0681/LSP-DKS/SRTF/IX/2026",
+    certificateNumber: "63111 2521 0 0000991 2026",
     validUntil: "2029",
     pdfUrl: "https://drive.google.com/file/d/1NVUCnbQehcOyUyb86HOKjR3Oy1MRcmM-/view?usp=sharing",
   },
