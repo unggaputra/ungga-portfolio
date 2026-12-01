@@ -16,10 +16,10 @@ export const certifications: Certification[] = [
     issuer: "BNSP Certification",
     category: "Sertifikasi Kompetensi",
     year: "2026",
-    image: "/images/certificates/bnsp-data-scientist.png",
+    image: "/images/certificates/sertifikasi-data-scientist.png",
     certificateNumber: "04.0681/LSP-DKS/SRTF/IX/2026",
     validUntil: "2029",
-    pdfUrl: "https://drive.google.com/file/d/1hEJ0nKQWuaLN1quNWSBmKuW7SngOZRHX/view?usp=drive_link",
+    pdfUrl: "https://drive.google.com/file/d/1NVUCnbQehcOyUyb86HOKjR3Oy1MRcmM-/view?usp=sharing",
   },
   {
     title: "Getting Started with Data",
